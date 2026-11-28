@@ -45,7 +45,7 @@
             "open_issues": 11,
             "owner": "raystack",
             "repo": "firehose",
-            "stars": 344,
+            "stars": 343,
             "topics": [
               "apache-kafka",
               "bigquery",
@@ -203,11 +203,11 @@
             "id": 69400326,
             "language": "Java",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T21:01:49Z",
-            "open_issues": 1331,
+            "last_commit": "2026-11-28T19:41:31Z",
+            "open_issues": 1332,
             "owner": "confluentinc",
             "repo": "ksql",
-            "stars": 318,
+            "stars": 319,
             "topics": [
               "event-streaming-database",
               "interactive",
@@ -237,11 +237,11 @@
             "id": 2211243,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T20:14:24Z",
-            "open_issues": 732,
+            "last_commit": "2026-11-27T23:47:37Z",
+            "open_issues": 736,
             "owner": "apache",
             "repo": "kafka",
-            "stars": 34323,
+            "stars": 34312,
             "topics": [
               "java",
               "kafka",
@@ -264,7 +264,7 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T15:26:32Z",
-            "open_issues": 98,
+            "open_issues": 99,
             "owner": "Aiven-Open",
             "repo": "karapace",
             "stars": 642,
@@ -289,7 +289,7 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T15:26:32Z",
-            "open_issues": 98,
+            "open_issues": 99,
             "owner": "Aiven-Open",
             "repo": "karapace",
             "stars": 642,
@@ -372,7 +372,7 @@
             "language": "Java",
             "license": "MIT",
             "last_commit": "2026-11-26T21:54:10Z",
-            "open_issues": 648,
+            "open_issues": 650,
             "owner": "testcontainers",
             "repo": "testcontainers-java",
             "stars": 8773,
@@ -406,7 +406,7 @@
             "open_issues": 224,
             "owner": "smartloli",
             "repo": "EFAK",
-            "stars": 3177,
+            "stars": 3176,
             "topics": [
               "ai",
               "consumer-group",
@@ -465,7 +465,7 @@
             "open_issues": 30,
             "owner": "gunnarmorling",
             "repo": "awesome-opensource-data-engineering",
-            "stars": 3316,
+            "stars": 3317,
             "topics": [
               "awesome-list",
               "data-engineering"
@@ -478,7 +478,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T21:09:12.482Z",
+    "last_updated": "2026-11-28T19:56:09.620Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of all awesome open-source contributions for the Apache Kafka project",
